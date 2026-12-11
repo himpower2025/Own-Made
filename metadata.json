@@ -1,0 +1,6 @@
+{
+  "name": "Alder & Folio",
+  "description": "Curated select shop for archival calendars, original artworks, and independent art monographs with 1:1 inquiries and bank transfer acquisition.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
