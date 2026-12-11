@@ -112,7 +112,7 @@ export function InquiryBagDrawer({
       onClick={handleResetAndClose}
     >
       <div
-        className="w-full max-w-lg h-full bg-[#F8F8F6] border-l border-[#DCDCD5] shadow-2xl flex flex-col"
+        className="w-full max-w-lg xl:max-w-xl h-full bg-[#F8F8F6] border-l border-[#DCDCD5] shadow-2xl flex flex-col"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Drawer Header */}

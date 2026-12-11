@@ -27,7 +27,7 @@ export function Header({
 
   return (
     <header className="sticky top-0 z-40 bg-[#F8F8F6]/95 backdrop-blur-sm border-b border-[#E4E4DF]">
-      <div className="max-w-[1200px] mx-auto px-6 h-16 flex items-center justify-between gap-8">
+      <div className="w-full max-w-[1720px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-12 2xl:px-16 h-16 flex items-center justify-between gap-4 sm:gap-8">
         {/* Zone 1: Single-line brand mark + wordmark */}
         <button
           type="button"
@@ -41,7 +41,7 @@ export function Header({
         {/* Zone 2: 5 concise single-line text navigation links */}
         <nav
           aria-label="Primary Navigation"
-          className="hidden md:flex items-center gap-7 text-sm text-[#52524C]"
+          className="hidden md:flex items-center gap-6 lg:gap-8 xl:gap-10 text-sm text-[#52524C]"
         >
           <button
             type="button"
@@ -111,32 +111,32 @@ export function Header({
       </div>
 
       {mobileMenuOpen && (
-        <div className="md:hidden border-t border-[#E4E4DF] bg-[#F8F8F6] px-6 py-4 flex flex-col gap-3 text-sm text-[#3F3F3B]">
+        <div className="md:hidden border-t border-[#E4E4DF] bg-[#F8F8F6] px-4 sm:px-6 py-4 flex flex-col gap-1.5 text-sm text-[#3F3F3B]">
           <button
             type="button"
             onClick={() => handleCategoryClick('All')}
-            className="text-left py-2 hover:text-[#18181B]"
+            className="text-left py-2.5 min-h-[44px] hover:text-[#18181B]"
           >
             Shop All Items
           </button>
           <button
             type="button"
             onClick={() => handleCategoryClick('Calendars')}
-            className="text-left py-2 hover:text-[#18181B]"
+            className="text-left py-2.5 min-h-[44px] hover:text-[#18181B]"
           >
             Calendars
           </button>
           <button
             type="button"
             onClick={() => handleCategoryClick('Paintings')}
-            className="text-left py-2 hover:text-[#18181B]"
+            className="text-left py-2.5 min-h-[44px] hover:text-[#18181B]"
           >
             Paintings
           </button>
           <button
             type="button"
             onClick={() => handleCategoryClick('Books')}
-            className="text-left py-2 hover:text-[#18181B]"
+            className="text-left py-2.5 min-h-[44px] hover:text-[#18181B]"
           >
             Books
           </button>
@@ -146,7 +146,7 @@ export function Header({
               onOpenStudio();
               setMobileMenuOpen(false);
             }}
-            className="text-left py-2 text-[#243B34] font-medium"
+            className="text-left py-2.5 min-h-[44px] text-[#243B34] font-medium"
           >
             Seller &amp; Admin Hub
           </button>

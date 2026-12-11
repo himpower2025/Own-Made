@@ -39,7 +39,7 @@ export function ProductDetailModal({
       onClick={onClose}
     >
       <div
-        className="relative w-full max-w-4xl max-h-[92vh] overflow-y-auto bg-[#F8F8F6] border border-[#DCDCD5] rounded-lg shadow-xl grid grid-cols-1 md:grid-cols-12"
+        className="relative w-full max-w-4xl xl:max-w-5xl max-h-[92vh] overflow-y-auto bg-[#F8F8F6] border border-[#DCDCD5] rounded-lg shadow-xl grid grid-cols-1 md:grid-cols-12"
         onClick={(e) => e.stopPropagation()}
       >
         <button

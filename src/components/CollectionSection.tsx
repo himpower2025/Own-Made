@@ -67,9 +67,9 @@ export function CollectionSection({
   }, [products, selectedCategory, searchQuery, sortBy]);
 
   return (
-    <section id="collection" className="py-14 lg:py-20">
-      <div className="max-w-[1200px] mx-auto px-6">
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-8 border-b border-[#E4E4DF]">
+    <section id="collection" className="py-10 sm:py-14 lg:py-20">
+      <div className="w-full max-w-[1720px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-12 2xl:px-16">
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-6 sm:pb-8 border-b border-[#E4E4DF]">
           <div>
             <p className="text-xs tracking-[0.14em] uppercase text-[#6B6B64] mb-2">
               Shop Items
@@ -79,8 +79,8 @@ export function CollectionSection({
             </h2>
           </div>
 
-          <div className="flex flex-wrap items-center gap-3">
-            <div className="relative">
+          <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full md:w-auto">
+            <div className="relative flex-1 sm:flex-initial">
               <Search
                 className="w-4 h-4 text-[#71716A] absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none"
                 aria-hidden="true"
@@ -91,7 +91,7 @@ export function CollectionSection({
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Search item or maker"
                 aria-label="Search items"
-                className="w-52 sm:w-60 pl-9 pr-3 py-2 text-sm bg-white border border-[#DCDCD5] rounded-md text-[#18181B] placeholder:text-[#8A8A82] focus:outline-none focus:border-[#243B34]"
+                className="w-full sm:w-60 lg:w-64 pl-9 pr-3 py-2.5 min-h-[42px] text-sm bg-white border border-[#DCDCD5] rounded-md text-[#18181B] placeholder:text-[#8A8A82] focus:outline-none focus:border-[#243B34]"
               />
             </div>
 
@@ -99,7 +99,7 @@ export function CollectionSection({
               value={sortBy}
               onChange={(e) => setSortBy(e.target.value as SortOption)}
               aria-label="Sort items"
-              className="px-3 py-2 text-sm bg-white border border-[#DCDCD5] rounded-md text-[#18181B] focus:outline-none focus:border-[#243B34] cursor-pointer"
+              className="px-3 py-2.5 min-h-[42px] text-sm bg-white border border-[#DCDCD5] rounded-md text-[#18181B] focus:outline-none focus:border-[#243B34] cursor-pointer"
             >
               <option value="featured">Featured</option>
               <option value="newest">Newest First</option>
@@ -157,7 +157,7 @@ export function CollectionSection({
             </button>
           </div>
         ) : (
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4 gap-x-6 lg:gap-x-8 gap-y-10 sm:gap-y-12">
             {visibleProducts.map((product) => {
               const isSold = product.status === 'sold';
               return (

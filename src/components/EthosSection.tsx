@@ -9,7 +9,7 @@ export function EthosSection({
 }: EthosSectionProps) {
   return (
     <section className="border-t border-[#E4E4DF] bg-[#F2F2EE]">
-      <div className="max-w-[1200px] mx-auto px-6 py-16 lg:py-20">
+      <div className="w-full max-w-[1720px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-12 2xl:px-16 py-12 sm:py-16 lg:py-20">
         <div className="max-w-xl mb-12">
           <p className="text-xs tracking-[0.14em] uppercase text-[#6B6B64] mb-2">
             How It Works

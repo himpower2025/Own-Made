@@ -78,7 +78,7 @@ export function InquiryTrackerModal({
       onClick={onClose}
     >
       <div
-        className="w-full max-w-2xl max-h-[90vh] overflow-y-auto bg-[#F8F8F6] border border-[#DCDCD5] rounded-lg shadow-xl p-6 sm:p-8"
+        className="w-full max-w-2xl xl:max-w-3xl max-h-[90vh] overflow-y-auto bg-[#F8F8F6] border border-[#DCDCD5] rounded-lg shadow-xl p-5 sm:p-8"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-start justify-between gap-4 pb-5 border-b border-[#E4E4DF]">

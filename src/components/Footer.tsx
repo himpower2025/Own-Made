@@ -14,7 +14,7 @@ export function Footer({
 }: FooterProps) {
   return (
     <footer className="border-t border-[#E4E4DF] bg-[#F8F8F6]">
-      <div className="max-w-[1200px] mx-auto px-6 py-12 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+      <div className="w-full max-w-[1720px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-12 2xl:px-16 py-10 sm:py-12 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
         <div>
           <div className="inline-flex items-center gap-2.5">
             <BrandMark className="w-6 h-6 shrink-0" />
