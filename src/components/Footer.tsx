@@ -1,4 +1,5 @@
 import { ProductCategory } from '../types';
+import { BrandMark } from './BrandLogo';
 
 interface FooterProps {
   onNavigateStorefront: (category?: ProductCategory | 'All') => void;
@@ -15,10 +16,13 @@ export function Footer({
     <footer className="border-t border-[#E4E4DF] bg-[#F8F8F6]">
       <div className="max-w-[1200px] mx-auto px-6 py-12 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
         <div>
-          <span className="font-editorial text-xl text-[#18181B]">
-            Own &amp; Made
-          </span>
-          <p className="mt-1 text-xs text-[#6B6B64]">
+          <div className="inline-flex items-center gap-2.5">
+            <BrandMark className="w-6 h-6 shrink-0" />
+            <span className="font-editorial text-xl text-[#18181B]">
+              Own &amp; Made
+            </span>
+          </div>
+          <p className="mt-1.5 text-xs text-[#6B6B64]">
             Personal &amp; handmade calendars, paintings, and books.
           </p>
         </div>

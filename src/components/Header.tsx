@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Menu, ShoppingBag, X } from 'lucide-react';
 import { ProductCategory } from '../types';
+import { BrandMark } from './BrandLogo';
 
 interface HeaderProps {
   bagCount: number;
@@ -27,13 +28,14 @@ export function Header({
   return (
     <header className="sticky top-0 z-40 bg-[#F8F8F6]/95 backdrop-blur-sm border-b border-[#E4E4DF]">
       <div className="max-w-[1200px] mx-auto px-6 h-16 flex items-center justify-between gap-8">
-        {/* Zone 1: Single text element wordmark */}
+        {/* Zone 1: Single-line brand mark + wordmark */}
         <button
           type="button"
           onClick={() => handleCategoryClick('All')}
-          className="font-editorial text-2xl font-medium tracking-tight text-[#18181B] whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#243B34] rounded-sm"
+          className="inline-flex items-center gap-2.5 font-editorial text-2xl font-medium tracking-tight text-[#18181B] whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#243B34] rounded-sm"
         >
-          Own &amp; Made
+          <BrandMark className="w-7 h-7 shrink-0" />
+          <span>Own &amp; Made</span>
         </button>
 
         {/* Zone 2: 5 concise single-line text navigation links */}

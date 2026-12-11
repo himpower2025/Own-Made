@@ -26,6 +26,7 @@ import {
   StudioSession,
 } from '../types';
 import { formatNPR } from '../utils/formatPrice';
+import { BrandMark } from './BrandLogo';
 import { ProductVisual } from './ProductVisual';
 
 interface StudioPortalProps {
@@ -357,10 +358,13 @@ export function StudioPortal({
         </button>
 
         <div className="max-w-xl mx-auto bg-white border border-[#DCDCD5] rounded-lg p-6 sm:p-10">
-          <p className="text-xs uppercase tracking-[0.14em] text-[#6B6B64]">
-            Admin &amp; Seller Login
-          </p>
-          <h1 className="mt-2 font-editorial text-3xl sm:text-4xl text-[#18181B]">
+          <div className="flex items-center gap-3 mb-3">
+            <BrandMark className="w-8 h-8 shrink-0" />
+            <p className="text-xs uppercase tracking-[0.14em] text-[#6B6B64]">
+              Admin &amp; Seller Login
+            </p>
+          </div>
+          <h1 className="font-editorial text-3xl sm:text-4xl text-[#18181B]">
             Own &amp; Made Seller Hub
           </h1>
           <p className="mt-2 text-sm text-[#52524C] leading-relaxed">
