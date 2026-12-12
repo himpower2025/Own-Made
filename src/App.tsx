@@ -11,6 +11,7 @@ import { Header } from './components/Header';
 import { Hero } from './components/Hero';
 import { InquiryBagDrawer } from './components/InquiryBagDrawer';
 import { InquiryTrackerModal } from './components/InquiryTrackerModal';
+import { LegalDocType, LegalDocumentModal } from './components/LegalDocumentModal';
 import { ProductDetailModal } from './components/ProductDetailModal';
 import { StudioPortal } from './components/StudioPortal';
 import { useShopStore } from './hooks/useShopStore';
@@ -28,6 +29,9 @@ export default function App() {
   const [bagOpen, setBagOpen] = useState(false);
   const [trackerOpen, setTrackerOpen] = useState(false);
   const [trackerReference, setTrackerReference] = useState('');
+  const [activeLegalDoc, setActiveLegalDoc] = useState<LegalDocType | null>(
+    null
+  );
 
   const bagCount = store.bag.reduce((sum, item) => sum + item.quantity, 0);
 
@@ -125,6 +129,7 @@ export default function App() {
           window.scrollTo({ top: 0, behavior: 'smooth' });
         }}
         onOpenLookup={() => handleOpenTracker()}
+        onOpenLegal={(doc) => setActiveLegalDoc(doc)}
       />
 
       <ProductDetailModal
@@ -155,6 +160,13 @@ export default function App() {
         bankConfig={store.settings.bankConfig}
         onClose={() => setTrackerOpen(false)}
         onSendMessage={store.addInquiryMessage}
+      />
+
+      <LegalDocumentModal
+        activeDoc={activeLegalDoc}
+        curatorEmail={store.settings.curatorEmail}
+        onSwitchDoc={setActiveLegalDoc}
+        onClose={() => setActiveLegalDoc(null)}
       />
     </div>
   );
